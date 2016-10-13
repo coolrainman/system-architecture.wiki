@@ -5,3 +5,4 @@
     稳定性不高：一个微不足道的小问题，可以导致整个应用挂掉
     扩展性不够：无法满足高并发情况下的业务需求
 
+![分库](http://mmbiz.qpic.cn/mmbiz/LaW7jDBKBg3G7TxZibN3wJZn14JHLTlGAu8QGkYDxibGzhKgmt8xNnq5uLctAxGetk9cIv0OBrlN9wktVzarjswg/640?wx_fmt=jpeg&wxfrom=5&wx_lazy=1)
